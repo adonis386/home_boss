@@ -12,57 +12,60 @@
 <body>
     <!-- Header -->
     <header class="header">
-        <nav class="nav">
-            <div class="nav-container">
+        <div class="container">
+            <div class="header-content">
                 <div class="logo">
-                    <h2>Home Boss</h2>
+                    <img src="logo-a.png" alt="Home Boss Logo" class="logo-img">
                 </div>
-                <div class="nav-links">
-                    <a href="#servicios">Servicios</a>
-                    <a href="#beneficios">Beneficios</a>
-                    <a href="#sobre-nosotros">Nosotros</a>
-                    <a href="#contacto">Contacto</a>
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="#inicio" class="nav-link active">Inicio</a></li>
+                        <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+                        <li class="nav-item"><a href="#sobre-nosotros" class="nav-link">Nosotros</a></li>
+                        <li class="nav-item"><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                        <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                <div class="header-contact">
+                    <a href="tel:+15551234567" class="contact-link">
+                        <i class="fas fa-phone"></i> (555) 123-4567
+                    </a>
                 </div>
-                <div class="nav-cta">
-                    <a href="#contacto" class="btn-primary">Cotización Gratis</a>
-                </div>
+                <button class="mobile-menu-toggle" aria-label="Menú">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
-        </nav>
+        </div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero">
-        <div class="hero-container">
+        <div class="container">
             <div class="hero-content">
-                <h1>Transforma tu hogar con insulación profesional</h1>
-                <p class="hero-subtitle">Ahorra energía, mejora el confort y protege tu inversión con servicios de insulación de alta calidad en Atlanta, Georgia</p>
-                <div class="hero-features">
-                    <div class="feature">
-                        <i class="fas fa-shield-alt"></i>
-                        <span>Protección todo el año</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-dollar-sign"></i>
-                        <span>Ahorro garantizado</span>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-leaf"></i>
-                        <span>Calidad del aire</span>
-                    </div>
+                <div class="hero-text">
+                    <h1>Transforma tu hogar con insulación profesional</h1>
+                    <p>Ahorra energía, mejora el confort y protege tu inversión con servicios de insulación de alta calidad en Atlanta, Georgia</p>
+                    <a href="#contacto" class="btn-primary">Solicitar Cotización</a>
                 </div>
-                <div class="hero-cta">
-                    <a href="#contacto" class="btn-primary btn-large">Obtener Cotización Gratis</a>
-                    <a href="#servicios" class="btn-secondary btn-large">Ver Servicios</a>
+                <div class="hero-image">
+                    <img src="alejandra-header.png" alt="Técnico de Home Boss instalando insulación" class="client-image">
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="client-tools">
-                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=400&fit=crop&crop=center" alt="Cliente con herramientas de insulación" class="client-img">
-                    <div class="tools-overlay">
-                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=100&h=100&fit=crop&crop=center" alt="Herramientas de insulación" class="tool tool-1">
-                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=100&h=100&fit=crop&crop=center" alt="Material de insulación" class="tool tool-2">
-                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=100&h=100&fit=crop&crop=center" alt="Equipo profesional" class="tool tool-3">
-                    </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <div class="feature-icon">🏠</div>
+                    <h3>+1000</h3>
+                    <p>Hogares protegidos</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⭐</div>
+                    <h3>5.0</h3>
+                    <p>Calificación promedio</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔧</div>
+                    <h3>15+</h3>
+                    <p>Años de experiencia</p>
                 </div>
             </div>
         </div>
