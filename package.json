@@ -1,0 +1,35 @@
+{
+  "name": "homeboss-landing",
+  "version": "1.0.0",
+  "description": "Landing page profesional para Home Boss - Servicios de insulación en Atlanta, Georgia",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "landing-page",
+    "insulation",
+    "atlanta",
+    "georgia",
+    "home-improvement",
+    "responsive",
+    "modern-design"
+  ],
+  "author": "Home Boss Team",
+  "license": "Proprietary",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/homeboss/landing-page.git"
+  },
+  "bugs": {
+    "url": "https://github.com/homeboss/landing-page/issues"
+  },
+  "homepage": "https://homeboss.com",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
